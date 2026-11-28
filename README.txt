@@ -1,0 +1,2 @@
+Reichert Website – Entwurf
+Alle Dateien direkt in das GitHub-Repository hochladen. GitHub Settings > Pages > Deploy from a branch > main / root. Vor Veröffentlichung Impressum und Datenschutz vervollständigen. Bilder werden extern von Webador geladen; lokal speichern und Rechte prüfen. Galerie und Bewertungen wurden nicht vollständig übernommen. Formular öffnet E-Mail-App, kein Serverversand. Original: https://www.renereicherthausmeister-abrissservice.de/
